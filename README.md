@@ -60,9 +60,6 @@ Most of my day-to-day focus sits right where applied ML meets practical systems 
 - **Payments &amp; financial reconciliation**: High-throughput ledger matching with microsecond latencies and zero margin of error.
 - **Compiler internals**: Digging into PyTorch Dynamo, `torch.compile`, and operator lowering.
 
-> 💡 *Guiding Invariant*: **"If a model loses to its own simple baseline, my READMEs say so right on the front page alongside the headline number."**
-
----
 
 <a id="runtime--stack"></a>
 ### 💻 System Environment &amp; Tech Stack
